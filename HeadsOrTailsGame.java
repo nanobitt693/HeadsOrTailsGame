@@ -3,7 +3,15 @@ import java.util.Scanner;
 public class HeadsOrTailsGame {
     public static void main(String[] args) {
         Random random = new Random();
-        
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Who are you?");
+        System.out.println(">");
+
+        String name = scanner.nextLine();
+
+        System.out.println("Hello, " + name + "!");
+
         int headsCount = 0;
         int tailsCount = 0;
 
